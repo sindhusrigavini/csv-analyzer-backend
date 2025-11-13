@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #edf2ff 0%, #e9f3ff 100%);
+  color: #2d2d2d;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 950px;
+  margin: 3rem auto;
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #0b3ab0;
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+header p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.upload-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input[type="file"] {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccd5ff;
+  background: #f8faff;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button {
+  background: linear-gradient(to right, #0b57d0, #003c99);
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(11, 87, 208, 0.3);
+}
+
+.loader {
+  text-align: center;
+  color: #0b57d0;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.results {
+  background: #f9fbff;
+  border: 1px solid #e1e6ff;
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+.results h2 {
+  color: #0b3ab0;
+  border-bottom: 2px solid #dbe2fa;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.results h3 {
+  color: #0a3a7a;
+  margin-top: 1.5rem;
+}
+
+.results ul {
+  margin-left: 1.5rem;
+  color: #333;
+}
+
+.results li {
+  margin-bottom: 0.4rem;
+}
+
+.chart-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  display: block;
+  margin: 1.5rem auto;
+  border: 1px solid #d0d7ff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+pre {
+  background: #f4f7ff;
+  color: #2d2d2d;
+  padding: 1rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 0.9rem;
+  border: 1px solid #e2e8ff;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #777;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📊 AI CSV Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>📊 AI CSV Analyzer</h1>
+        <p>Upload your CSV and instantly turn data into insights, visuals, and trends.</p>
+      </header>
+
+      <div class="upload-section">
+        <input type="file" id="file" accept=".csv" />
+        <button onclick="uploadCSV()">Analyze</button>
+      </div>
+
+      <div id="loader" class="loader hidden">🔍 Analyzing your data... Please wait</div>
+
+      <div id="output" class="results"></div>
+    </div>
+
+    <footer>
+      <p>✨ Powered by AI Data Analyzer</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
